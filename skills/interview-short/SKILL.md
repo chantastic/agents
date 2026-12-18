@@ -1,6 +1,6 @@
 ---
 name: interview-short
-description: Turn a long interview, podcast or fireside-chat video into a snappy vertical (9:16) short with burned-in captions, hand-drawn After Effects cutaway graphics, stickers, Artlist sound effects and a -14 LUFS master. Use this whenever the user hands you an interview/conversation video (an .mp4 in Downloads, a YouTube rip, a conference recording) and wants it cut down, made shortform, made "snappy", turned into a reel/TikTok/Short, given b-roll, motion graphics, captions or SFX, or wants to continue such a project (a folder like ~/Downloads/NAME-ae with build.jsx). Also use it for questions about how the previous shorts were made.
+description: Turn a long interview, podcast or fireside-chat video into a snappy vertical (9:16) short with burned-in captions, hand-drawn After Effects cutaway graphics, stickers, Artlist sound effects and a -14 LUFS master. Use this whenever the user hands you an interview/conversation video (an .mp4 in Downloads, a YouTube rip, a conference recording) and wants it cut down, made shortform, made "snappy", turned into a reel/TikTok/Short, given b-roll, motion graphics, captions or SFX, or wants to continue such a project (a folder like ~/Downloads/NAME-ae with build.jsx). Also use it for questions about how the previous shorts were made. For character-led documentary portraits or behind-the-launch films, use documentary-short, including when the film needs vertical versions.
 ---
 
 # Interview → snappy vertical short
