@@ -1,16 +1,13 @@
-# Pre-publish checklist
+# Release preflight
 
-- [ ] Tracker row exists and is current (format, date, owner)
-- [ ] Speaker approval
-- [ ] Partner approval (if any partner appears/mentioned)
-- [ ] Company comms approval
-- [ ] Panel approvals (all panelists)
-- [ ] Factual claims verified
-- [ ] Archival/music/third-party rights cleared
-- [ ] Sensitive on-screen data checked (demo accounts confirmed OK, not assumed)
-- [ ] Export matches spec (16:9 full / 9:16 Short, current length limit verified)
-- [ ] Captions ready
-- [ ] Title, description, thumbnail, chapters ready
-- [ ] Social plan reconciled with Growth (dates, standalone cut vs Short)
-- [ ] Checked existing posts on YouTube + X @WorkOS
-- [ ] After publish: URLs + dates in tracker, public visibility verified
+Apply the items relevant to this release. Keep unresolved items with the affected destination.
+
+- [ ] Approved scope, account, exact master revision, target date, owner and visibility agree with the tracker.
+- [ ] Applicable speaker, partner, panel and company approvals, factual claims, third-party footage, music and marks checked.
+- [ ] For coordinated channels, Growth schedule and ownership reconciled. Check scheduled, pending and live posts, including automatic cross-posts.
+- [ ] Current platform constraints checked where needed. Dimensions, frame rate, duration, audio sync, speech transitions, peak and loudness checked against delivery intent.
+- [ ] Pauseable frames reviewed for private data, including demo accounts, cropped edges and moving screens.
+- [ ] Same moment compared at feed width in light and dark mode across variants, including the first reaction, fastest exchange and last line. Intentional differences recorded.
+- [ ] Caption mode, language and speakers checked. No missing, repeated or accidental auto-captions. Sidecar still attached after processing.
+- [ ] Copy, paragraph breaks, tags, title, cover, chapters, audience and any related links checked in context.
+- [ ] After submission, record URL, date, status and verified visibility. Check playback and captions. Keep failures, replaced versions and unverified details explicit.
